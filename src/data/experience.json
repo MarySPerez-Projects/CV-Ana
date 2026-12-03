@@ -1,0 +1,234 @@
+[
+  {
+    "id": "exp-1",
+    "role": "Encargada del local de Alimentos",
+    "startDate": {
+      "month": "Dic",
+      "year": "2020"
+    },
+    "endDate": {
+      "month": "Mar",
+      "year": "2021",
+      "isPresent": false
+    },
+    "company": "Negocio Anónimo",
+    "modality": "Presencial, Barquisimeto - Edo. Lara",
+    "details": [
+      "Operaciones en punto inalámbrico",
+      "Revisión del estado de la mercancía",
+      "Llevar registro de los pagos",
+      "Atención al cliente y ventas"
+    ],
+    "improvements": [],
+    "tools": []
+  },
+
+  {
+    "id": "exp-2",
+    "role": "Atención al Cliente Online (Préstamos Legales)",
+    "startDate": {
+      "month": "Ene",
+      "year": "2021"
+    },
+    "endDate": {
+      "month": "Ene",
+      "year": "2022",
+      "isPresent": false
+    },
+    "company": "Banco Azteca - México",
+    "modality": "Remoto",
+    "details": [
+      "Asesorar al cliente (detalle incompleto en el CV original)"
+    ],
+    "improvements": [],
+    "tools": []
+  },
+
+
+
+
+  {
+    "id": "exp-3",
+    "role": "Vendedora de Ropa para dama",
+    "startDate": {
+      "month": "May",
+      "year": "2021"
+    },
+    "endDate": {
+      "month": "Ago",
+      "year": "2021",
+      "isPresent": false
+    },
+    "company": "Jakeline Fashion",
+    "modality": "Presencial, Barquisimeto - Edo. Lara",
+    "details": [
+      "Atención al cliente",
+      "Revisión de mercancía"
+    ],
+    "improvements": [],
+    "tools": []
+  },
+
+
+
+  {
+    "id": "exp-4",
+    "role": "Vendedora de Artículos para dama",
+    "startDate": {
+      "month": "Ago",
+      "year": "2021"
+    },
+    "endDate": {
+      "month": "Nov",
+      "year": "2021",
+      "isPresent": false
+    },
+    "company": "Inversiones YTZ",
+    "modality": "Presencial, Barquisimeto - Edo. Lara",
+    "details": [
+      "Atención al cliente",
+      "Revisión de mercancía"
+    ],
+    "improvements": [],
+    "tools": []
+  },
+
+
+  {
+    "id": "exp-5",
+    "role": "Vendedora de Ropa para caballero",
+    "startDate": {
+      "month": "Nov",
+      "year": "2021"
+    },
+    "endDate": {
+      "month": "Ene",
+      "year": "2022",
+      "isPresent": false
+    },
+    "company": "Estivaneli",
+    "modality": "Presencial, C.C. Sambil, Barquisimeto - Edo. Lara",
+    "details": [
+      "Organización de productos",
+      "Escaparatista (diseño y creación de escaparates para la tienda)",
+      "Atención al cliente"
+    ],
+    "improvements": [],
+    "tools": []
+  },
+
+
+  {
+    "id": "exp-6",
+    "role": "Vendedora de Ropa de dama, lencería y Artículos de cocina",
+    "startDate": {
+      "month": "Ene",
+      "year": "2022"
+    },
+    "endDate": {
+      "month": "Abr",
+      "year": "2022",
+      "isPresent": false
+    },
+    "company": "GINA",
+    "modality": "Presencial, Urb. Nueva Segovia, Barquisimeto - Edo. Lara",
+    "details": [
+      "Escaparatista",
+      "Organización de productos",
+      "Revisión de mercancía",
+      "Atención al cliente"
+    ],
+    "improvements": [],
+    "tools": []
+  },
+
+
+
+  {
+    "id": "exp-7",
+    "role": "Community Manager, Editora de Videos y Fotos, Fotógrafa",
+    "startDate": {
+      "month": "May",
+      "year": "2023"
+    },
+    "endDate": {
+      "month": "May",
+      "year": "2023",
+      "isPresent": false
+    },
+    "company": "Jeanette Kariina - Marca Personal",
+    "modality": "",
+    "details": [
+      "Edición de videos",
+      "Sesión de fotos",
+      "Grabación"
+    ],
+    "improvements": [],
+    "tools": []
+  },
+
+
+  {
+    "id": "exp-8",
+    "role": "Editora de videos, Diseñadora gráfica y Community Manager",
+    "startDate": {
+      "month": "Jun",
+      "year": "2024"
+    },
+    "endDate": {
+      "month": "Ago",
+      "year": "2024",
+      "isPresent": false
+    },
+    "company": "Veterinaria Paraíso Animal",
+    "modality": "Presencial, Barquisimeto - Edo. Lara",
+    "details": [
+      "Edición de videos",
+      "Sesión de fotos",
+      "Grabación",
+      "Reedición de posts"
+    ],
+    "improvements": [
+      "Mejora de la cuenta de Instagram"
+    ],
+    "tools": []
+  },
+
+  
+  {
+    "id": "exp-9",
+    "role": "Community Manager",
+    "startDate": {
+      "month": "Ago",
+      "year": "2024"
+    },
+    "endDate": {
+      "month": "",
+      "year": "",
+      "isPresent": true
+    },
+    "company": "Pinchili",
+    "modality": "Presencial, C.C. Da Vinci, Barquisimeto - Edo. Lara",
+    "details": [
+      "Atención al cliente",
+      "Reportes de estadísticas de la semana",
+      "Asignación de ejecutivas",
+      "Creación de contenido",
+      "Grabación de contenido",
+      "Diseñadora de posts",
+      "Creadora de avatares de IA",
+      "Edición de videos en masa",
+      "Diseñadora de posts y portadas",
+      "Asesoría de inteligencia artificial actuales"
+
+
+    ],
+    "improvements": [
+        "Refrescamiento visual de la empresa",
+        "Manipulación de varias inteligencias artificiales para mejores resultados",
+        "Solución de problemas técnicos de inteligencias artificiales en el equipo"
+    ],
+    "tools": []
+  }
+]
+
