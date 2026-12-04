@@ -1,0 +1,1 @@
+hacer el hero section que tenga el fondo, texo e imagenes 
