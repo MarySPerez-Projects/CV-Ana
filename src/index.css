@@ -16,6 +16,10 @@
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .bg-brand-gradient {
   background: linear-gradient(90deg, #F59245 0%, #B83A5E 55%, #4A0E38 100%);
 }
